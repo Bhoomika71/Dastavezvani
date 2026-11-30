@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cpa2019-s2-7",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "2(7)",
+    "title": "Definition of consumer",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "consumer buyer purchaser customer goods bought paid service hired online shopping",
+    "text": "(7) \"consumer\" means any person who— (i) buys any goods for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any user of such goods other than the person who buys such goods for consideration paid or promised or partly paid or partly promised, or under any system of deferred payment, when such use is made with the approval of such person, but does not include a person who obtains such goods for resale or for any commercial purpose; or (ii) hires or avails of any service for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any beneficiary of such service ... when such services are availed of with the approval of the first mentioned person, but does not include a person who avails of such service for any commercial purpose. Explanation.—For the purposes of this clause,— (a) the expression 'commercial purpose' does not include use by a person of goods bought and used by him exclusively for the purpose of earning his livelihood, by means of self-employment; (b) the expressions 'buys any goods' and 'hires or avails any services' includes offline or online transactions through electronic means or by teleshopping or direct selling or multi-level marketing.",
+    "status": "ready"
+  },
+  {
+    "id": "cpa2019-s2-10",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "2(10)",
+    "title": "Definition of defect",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "defect defective faulty damaged broken not working quality quantity purity standard goods product phone appliance",
+    "text": "(10) \"defect\" means any fault, imperfection or shortcoming in the quality, quantity, potency, purity or standard which is required to be maintained by or under any law for the time being in force or under any contract, express or implied or as is claimed by the trader in any manner whatsoever in relation to any goods or product and the expression \"defective\" shall be construed accordingly.",
+    "status": "ready"
+  },
+  {
+    "id": "cpa2019-s2-11",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "2(11)",
+    "title": "Definition of deficiency",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "deficiency service fault shortcoming inadequate poor service repair insurance telecom bank delay claim recharge",
+    "text": "(11) \"deficiency\" means any fault, imperfection, shortcoming or inadequacy in the quality, nature and manner of performance which is required to be maintained by or under any law for the time being in force or has been undertaken to be performed by a person in pursuance of a contract or otherwise in relation to any service and includes— (i) any act of negligence or omission or commission by such person which causes loss or injury to the consumer; and (ii) deliberate withholding of relevant information by such person to the consumer",
+    "status": "ready"
+  },
+  {
+    "id": "cpa2019-s2-47",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "2(47)",
+    "title": "Definition of unfair trade practice",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "unfair trade practice refund not given refuse return replace false misleading overcharge price excess bill not issued",
+    "text": "(47) \"unfair trade practice\" means a trade practice which, for the purpose of promoting the sale, use or supply of any goods or for the provision of any service, adopts any unfair method or unfair or deceptive practice including any of the following practices, namely:— (i) making any statement, whether orally or in writing or by visible representation including by means of electronic record, which— (a) falsely represents that the goods are of a particular standard, quality, quantity, grade, composition, style or model; (b) falsely represents that the services are of a particular standard, quality or grade; ... (f) makes a false or misleading representation concerning the need for, or the usefulness of, any goods or services; ... (viii) refusing, after selling goods or rendering services, to take back or withdraw defective goods or to withdraw or discontinue deficient services and to refund the consideration thereof, if paid, within the period stipulated in the bill or cash memo or receipt or in the absence of such stipulation, within a period of thirty days;",
+    "status": "ready"
+  },
+  {
+    "id": "cpa2019-s34",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "34",
+    "title": "Jurisdiction of the District Commission",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "jurisdiction district commission where to file place resides business value of goods paid",
+    "text": "34. (1) Subject to the other provisions of this Act, the District Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration does not exceed one crore rupees: ... (2) A complaint shall be instituted in a District Commission within the local limits of whose jurisdiction,— (a) the opposite party or each of the opposite parties, where there are more than one, at the time of the institution of the complaint, ordinarily resides or carries on business or has a branch office or personally works for gain; or (b) any of the opposite parties, where there are more than one, at the time of the institution of the complaint, actually and voluntarily resides, or carries on business or has a branch office, or personally works for gain, provided that in such case the permission of the District Commission is given; or (c) the cause of action, wholly or in part, arises; or (d) the complainant resides or personally works for gain.",
+    "status": "ready",
+    "role": "procedure"
+  },
+  {
+    "id": "cpa2019-s35",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "35",
+    "title": "Manner in which complaint shall be made",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "complaint file filing how manner electronic online written signed",
+    "text": "35. (1) A complaint, in relation to any goods sold or delivered or agreed to be sold or delivered or any service provided or agreed to be provided, may be filed with a District Commission by— (a) the consumer,— (i) to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided; or (ii) who alleges unfair trade practice in respect of such goods or service; (b) any recognised consumer association, whether the consumer to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided, or who alleges unfair trade practice in respect of such goods or service, is a member of such association or not; (c) one or more consumers, where there are numerous consumers having the same interest, with the permission of the District Commission, on behalf of, or for the benefit of, all consumers so interested; or (d) the Central Government, the Central Authority or the State Government, as the case may be: Provided that the complaint under this sub-section may be filed electronically in such manner as may be prescribed. Explanation.—For the purposes of this sub-section, 'recognised consumer association' means any voluntary consumer association registered under any law for the time being in force.",
+    "status": "ready",
+    "role": "procedure"
+  },
+  {
+    "id": "cpa2019-s39",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "39",
+    "title": "Findings and reliefs of the District Commission",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "relief refund replace remove defect compensation damages costs order findings",
+    "text": "39. (1) Where the District Commission is satisfied that the goods complained against suffer from any of the defects specified in the complaint or that any of the allegations contained in the complaint about the services or any unfair trade practices, or claims for compensation under product liability are proved, it shall issue an order to the opposite party directing him to do one or more of the following, namely:— (a) to remove the defect pointed out by the appropriate laboratory from the goods in question; (b) to replace the goods with new goods of similar description which shall be free from any defect; (c) to return to the complainant the price, or, as the case may be, the charges paid by the complainant along with such interest on such price or charges as may be decided; (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or injury suffered by the consumer due to the negligence of the opposite party: Provided that the District Commission shall have the power to grant punitive damages in such circumstances as it deems fit; ... (f) to remove the defects in goods or deficiencies in the services in question; (g) to discontinue the unfair trade practice or restrictive trade practice and not to repeat them;",
+    "status": "ready"
+  },
+  {
+    "id": "cpa2019-s69",
+    "type": "provision",
+    "source": "Consumer Protection Act, 2019",
+    "section": "69",
+    "title": "Limitation period",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    "tags": "limitation time limit two years delay file late cause of action",
+    "text": "69. (1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+    "status": "ready",
+    "role": "procedure"
+  }
+]

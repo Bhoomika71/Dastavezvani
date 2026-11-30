@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b5d3b">
+  <title>दस्तावेज़वाणी</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="logo" aria-hidden="true">द</span>
+      <div><h1>दस्तावेज़वाणी</h1><span class="tag">बोलकर बनाइए उपभोक्ता शिकायत</span></div>
+    </div>
+    <button id="hfToggle" class="chip-btn" aria-pressed="true">🎙 हैंड्स-फ्री: चालू</button>
+  </header>
+
+  <ol id="stepper" class="stepper" aria-label="प्रगति">
+    <li data-n="1">बोलें</li><li data-n="2">जानकारी</li><li data-n="3">पुष्टि</li><li data-n="4">ड्राफ्ट</li>
+  </ol>
+
+  <div id="keyNotice" hidden></div>
+  <div id="banner" role="alert" hidden>
+    <span id="bannerText"></span>
+    <button id="retryBtn" class="small" hidden>दोबारा कोशिश करें</button>
+  </div>
+  <div id="status" aria-live="polite"></div>
+  <div id="heard" class="heard" hidden></div>
+
+  <main>
+    <!-- S1: welcome -->
+    <section id="S1" class="screen">
+      <h2 id="welcomeText">नमस्ते! अपनी समस्या बताइए।</h2>
+      <p class="hint">माइक दबाकर बोलिए। हिंदी, हिंग्लिश या अंग्रेज़ी, जैसे आप बात करते हैं। मैं पूछूँगा, आप बोलकर जवाब दीजिए।</p>
+      <button id="micStart" class="mic" aria-label="बोलना शुरू करें">🎤</button>
+      <p class="example">जैसे: "मैंने फ़ोन मँगाया था, ख़राब निकला, रिफंड नहीं मिला।"</p>
+      <button id="typeStart" class="link">या टाइप करके बताएँ</button>
+    </section>
+
+    <!-- S2: manual recording (when hands-free is off) -->
+    <section id="S2" class="screen" hidden>
+      <h2>सुन रहा हूँ…</h2>
+      <canvas id="wave" width="600" height="96"></canvas>
+      <p id="timer" class="timer">90</p>
+      <button id="stopRec" class="primary">बोल चुका, रोकें</button>
+      <button id="cancelRec" class="link">रद्द करें</button>
+    </section>
+
+    <!-- S3: editable transcript -->
+    <section id="S3" class="screen" hidden>
+      <h2>आपने यह कहा:</h2>
+      <p id="lowConf" class="warn" hidden>कुछ शब्द साफ़ नहीं थे। कृपया देखकर सुधार लें, ख़ासकर रकम और तारीख़।</p>
+      <textarea id="transcriptBox" rows="5" placeholder="यहाँ लिखें या सुधारें"></textarea>
+      <button id="sendTranscript" class="primary">आगे बढ़ें</button>
+      <button id="reRecord" class="secondary">🎤 दोबारा बोलें</button>
+    </section>
+
+    <!-- S4: checklist -->
+    <section id="S4" class="screen" hidden>
+      <h2>अब तक की जानकारी</h2>
+      <ul id="checklist" class="checklist"></ul>
+      <button id="toNext" class="primary">आगे</button>
+    </section>
+
+    <!-- S5: follow-up question -->
+    <section id="S5" class="screen" hidden>
+      <p id="progress" class="progress"></p>
+      <h2 id="question"></h2>
+      <button id="micAnswer" class="mic" aria-label="जवाब बोलें">🎤</button>
+      <div id="typedBox" hidden>
+        <textarea id="typedAnswer" rows="2" placeholder="यहाँ टाइप करें"></textarea>
+        <button id="sendTyped" class="secondary">भेजें</button>
+      </div>
+      <div class="row">
+        <button id="typeAnswer" class="link">टाइप करें</button>
+        <button id="skip" class="link">छोड़ें</button>
+        <button id="replay" class="link">🔊 फिर से सुनें</button>
+      </div>
+      <ul id="miniChecklist" class="chips"></ul>
+    </section>
+
+    <!-- S6: read-back confirmation -->
+    <section id="S6" class="screen" hidden>
+      <h2>क्या यह सही है?</h2>
+      <p id="summary" class="summary"></p>
+      <div class="row two">
+        <button id="yes" class="primary">✓ हाँ</button>
+        <button id="no" class="secondary">✗ नहीं</button>
+      </div>
+      <button id="micConfirm" class="link">🎤 बोलकर बताएँ</button>
+      <button id="replay2" class="link">🔊 फिर से सुनें</button>
+    </section>
+
+    <!-- S7: law and forum -->
+    <section id="S7" class="screen" hidden>
+      <h2>लागू कानून</h2>
+      <div id="lawList"></div>
+      <h3>कहाँ शिकायत करें</h3>
+      <div id="channelList"></div>
+      <h3>शिकायत की प्रक्रिया</h3>
+      <div id="procList"></div>
+      <button id="toDraft" class="primary">ड्राफ्ट देखें</button>
+    </section>
+
+    <!-- S8: draft -->
+    <section id="S8" class="screen" hidden>
+      <h2>आपकी शिकायत का ड्राफ्ट</h2>
+      <p class="hint">अपना नाम, पता और मोबाइल जोड़ सकते हैं (वैकल्पिक)। नीचे के पाठ में सीधे बदलाव कर सकते हैं। "अपडेट करें" दबाने पर आपके बदलाव मिट जाएँगे।</p>
+      <div class="form-grid">
+        <input id="dName" type="text" placeholder="आपका नाम" autocomplete="name">
+        <input id="dPhone" type="tel" inputmode="tel" placeholder="मोबाइल नंबर" autocomplete="tel">
+        <input id="dAddress" type="text" placeholder="आपका पता" autocomplete="street-address">
+        <input id="dPlace" type="text" placeholder="शहर / ज़िला">
+      </div>
+      <button id="updateDraft" class="secondary">ड्राफ्ट अपडेट करें</button>
+      <div class="drafts">
+        <div><label for="draftHi">हिंदी ड्राफ्ट</label><textarea id="draftHi" rows="16"></textarea></div>
+        <div><label for="draftEn">English draft</label><textarea id="draftEn" rows="16"></textarea></div>
+      </div>
+      <div class="row two">
+        <button id="listen" class="secondary">🔊 सुनाओ</button>
+        <button id="pdfBtn" class="primary">📄 PDF डाउनलोड</button>
+      </div>
+      <button id="toGuide" class="primary">फ़ाइलिंग गाइड</button>
+    </section>
+
+    <!-- S9: filing guide -->
+    <section id="S9" class="screen" hidden>
+      <h2>शिकायत कैसे दर्ज करें</h2>
+      <ol id="guideSteps" class="steps"></ol>
+      <button id="newComplaint" class="primary">नई शिकायत</button>
+    </section>
+
+    <!-- SX: not supported -->
+    <section id="SX" class="screen" hidden>
+      <h2 id="oosMsg"></h2>
+      <button id="newComplaint2" class="primary">नई शिकायत</button>
+    </section>
+  </main>
+
+  <footer>यह ड्राफ्टिंग में मदद है, कानूनी सलाह नहीं। This is a drafting aid, not legal advice.</footer>
+
+  <div id="listenBar" hidden>
+    <span class="dot"></span><span id="listenText">सुन रहा हूँ… बोलिए</span>
+    <span class="meter"><i id="level"></i></span>
+    <button id="stopListen" class="small">रुकें</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
